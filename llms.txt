@@ -1,0 +1,294 @@
+# UI/UX Pro Max - AI-Native Design System
+
+## Overview
+UI/UX Pro Max is a premium design intelligence system with searchable database of 120+ styles, 256+ color palettes, 100+ font pairings, 200+ product types, 150+ UX guidelines, 120+ icon entries, 32 GSAP motion presets, and 40 chart types across 25+ technology stacks.
+
+## AI Integration
+This skill is designed to be AI-native and works with any AI system (Claude, GPT-4, Cursor, Copilot, etc.). All design decisions are structured as machine-readable data for easy AI consumption.
+
+## Core Capabilities
+
+### 1. Design System Generation
+Generate comprehensive design systems with:
+- Three-layer token architecture (Primitive → Semantic → Component)
+- Premium design dials (variance, motion, density, accessibility, performance)
+- Color palettes with accessibility optimization
+- Typography pairings with readability scoring
+- Component specifications with accessibility features
+- Performance optimization guidelines
+
+### 2. Domain-Specific Searches
+Search across specialized domains:
+- `style`: 120+ UI styles with keywords and best practices
+- `color`: 256+ color palettes with contrast ratios
+- `typography`: 100+ font pairings with mood and readability
+- `product`: 200+ product types with reasoning rules
+- `ux`: 150+ UX guidelines with anti-patterns
+- `landing`: Landing page patterns with conversion optimization
+- `icons`: 120+ icon entries with accessibility notes
+- `charts`: 40 chart types with data viz best practices
+- `gsap`: 32 motion presets with performance notes
+- `tokens`: Design token architecture and naming conventions
+- `theming`: Multi-dimensional theming strategies
+- `a11y`: Accessibility patterns and WCAG compliance
+- `micro-interactions`: Pre-built interaction patterns
+
+### 3. Stack-Specific Guidelines
+Best practices for 25+ technology stacks:
+- React, Next.js, Vue, Nuxt, Svelte, SvelteKit
+- Angular, Laravel, Flutter, React Native
+- SwiftUI, Jetpack Compose, JavaFX, WPF, WinUI
+- Avalonia, Uno Platform, UWP, Three.js
+- HTML/CSS, SolidJS, Qwik, Remix, Eleventy
+
+### 4. Premium Features
+- AI Design Suggestions: Context-aware recommendations
+- Automatic Accessibility Scoring: WCAG compliance checking
+- Performance Optimization: Core Web Vitals optimization
+- Dark Mode Intelligence: Smart color contrast adaptation
+- Micro-Interaction Library: Accessible animation patterns
+- Real-Time Design Validation: Instant feedback on decisions
+- Design System Migration: Automated token conversion
+- Component Intelligence: Smart component suggestions
+
+## AI Context Pack Structure
+
+### Decision Trees
+Machine-readable decision trees for component selection:
+```json
+{
+  "version": "1.0",
+  "decision_tree": {
+    "buttons": {
+      "primary": {
+        "use_when": "Main action, high emphasis",
+        "alternatives": ["secondary_button", "text_button"],
+        "accessibility": "ARIA labels, keyboard nav, focus visible"
+      }
+    }
+  }
+}
+```
+
+### Token Reference
+Three-layer token system for AI understanding:
+```json
+{
+  "version": "1.0",
+  "token_hierarchy": {
+    "primitive": "Raw values - never use in components",
+    "semantic": "Purpose-based aliases - public API",
+    "component": "Component-specific values - scoped usage"
+  },
+  "naming_convention": "category-property-variant"
+}
+```
+
+### Pattern Library
+Reusable UI patterns with specifications:
+```json
+{
+  "version": "1.0",
+  "patterns": {
+    "card": {
+      "structure": "container + header + content + footer",
+      "variants": ["basic", "elevated", "interactive"],
+      "accessibility": "ARIA region, semantic heading"
+    }
+  }
+}
+```
+
+## Universal Interface
+
+### CLI Interface (Framework Agnostic)
+```bash
+# Generate design system
+python search.py "<query>" --design-system -p "Project Name"
+
+# Add premium dials
+python search.py "<query>" --design-system --variance 8 --motion 6 --density 4 --accessibility 9 --performance 8
+
+# Domain search
+python search.py "<keyword>" --domain <domain>
+
+# Stack guidelines
+python search.py "<keyword>" --stack <stack_name>
+
+# Persist design system
+python search.py "<query>" --design-system --persist -p "Project" --output-dir "./"
+```
+
+### JSON Output Format
+```bash
+python search.py "<query>" --design-system --json
+```
+
+Returns structured JSON with all design decisions:
+```json
+{
+  "project_name": "PROJECT",
+  "category": "SaaS",
+  "pattern": {...},
+  "style": {...},
+  "colors": {...},
+  "typography": {...},
+  "dials": {...},
+  "accessibility_config": {...},
+  "performance_config": {...}
+}
+```
+
+### Automation Interface
+```bash
+# Validate design system
+python automation.py validate --design-system "path/to/MASTER.md"
+
+# Performance audit
+python automation.py performance-audit --project-path "./"
+
+# Generate AI context pack
+python automation.py ai-context-pack --design-system "path" --output "ai-pack.json"
+```
+
+## Design Dial System
+
+Five 1-10 dials for fine-tuned control:
+
+| Dial | Low (1-3) | Mid (4-7) | High (8-10) |
+|------|-----------|-----------|-------------|
+| Variance | Centered/minimal | Balanced/modern | Bold/asymmetric |
+| Motion | Subtle micro-interactions | Standard scroll/stagger | Complex choreography |
+| Density | Spacious (24-96px) | Standard (16-64px) | Dense/dashboard (8-32px) |
+| Accessibility | Basic WCAG AA (4.5:1) | Enhanced AA (7.0:1) | WCAG AAA (21.0:1) |
+| Performance | Basic (500KB) | Core Web Vitals (300KB) | Maximum (150KB) |
+
+## Data Structure
+
+### Component Library
+50+ premium components with:
+- Accessibility features (ARIA labels, keyboard nav, focus states)
+- Performance notes (tree-shaking, minimal DOM, CSS containment)
+- Framework support (React, Vue, Svelte, Angular)
+- Variant specifications
+
+### Design System Database
+- 120+ UI styles with keywords and best practices
+- 256+ color palettes with contrast ratios
+- 100+ font pairings with readability scoring
+- 200+ product types with reasoning rules
+- 150+ UX guidelines with anti-patterns
+- 120+ icon entries with accessibility notes
+- 32 GSAP motion presets with performance notes
+- 40 chart types with data viz guidelines
+
+## Best Practices for AI Integration
+
+### 1. Always Use Semantic Tokens
+AI should reference semantic tokens (e.g., `--color-action-primary`) not primitive values (e.g., `#3B82F6`).
+
+### 2. Follow Decision Trees
+Use the provided decision trees to select appropriate components based on context.
+
+### 3. Respect Accessibility Levels
+Honor the accessibility dial settings when generating UI - higher values require stricter compliance.
+
+### 4. Optimize for Performance
+Follow performance dial settings - higher values require more aggressive optimization.
+
+### 5. Use Pattern Library
+Leverage the pattern library for consistent, proven UI patterns.
+
+### 6. Validate Before Output
+Run validation checks before generating final UI code.
+
+## Quick Start for AI Systems
+
+### Step 1: Analyze Request
+Extract:
+- Product type (SaaS, e-commerce, portfolio, etc.)
+- Target audience and context
+- Style keywords
+- Technology stack
+- Accessibility requirements
+- Performance constraints
+
+### Step 2: Generate Design System
+```bash
+python search.py "<product_type> <industry> <keywords>" --design-system --json
+```
+
+### Step 3: Apply Design Dials
+Based on requirements, set appropriate dial values (1-10).
+
+### Step 4: Deep Dive Domains
+Search specific domains for detailed guidance:
+```bash
+python search.py "<keyword>" --domain <domain>
+```
+
+### Step 5: Generate UI Code
+Use the design system, tokens, and patterns to generate accessible, performant UI code.
+
+### Step 6: Validate
+```bash
+python automation.py validate --design-system "path/to/MASTER.md"
+```
+
+## File Structure
+
+```
+ui-ux-pro-max/
+├── SKILL.md                    # Main skill documentation
+├── QUICKSTART.md              # Quick start guide
+├── llms.txt                   # AI-native documentation (this file)
+├── references/
+│   ├── premium-workflows.md   # Premium workflow templates
+│   ├── quick-reference.md     # Detailed UX guidelines
+│   └── pro-rules.md          # Pre-delivery checklist
+├── data/
+│   ├── premium-components.csv # Premium component library
+│   ├── component-library.csv # Component library comparison
+│   ├── styles.csv            # 120+ UI styles
+│   ├── colors.csv            # 256+ color palettes
+│   ├── typography.csv        # 100+ font pairings
+│   ├── products.csv          # 200+ product types
+│   ├── ux-guidelines.csv     # 150+ UX guidelines
+│   ├── icons.csv             # 120+ icon entries
+│   ├── charts.csv            # 40 chart types
+│   ├── motion.csv            # 32 GSAP motion presets
+│   └── stacks/               # Stack-specific guidelines
+└── scripts/
+    ├── search.py             # Main search interface
+    ├── design_system.py      # Design system generator
+    ├── core.py               # Core search functionality
+    └── automation.py         # Automation & CI/CD tools
+```
+
+## Universal Compatibility
+
+This skill works with:
+- **Claude** (Anthropic)
+- **GPT-4** (OpenAI)
+- **Cursor** (AI code editor)
+- **Copilot** (GitHub)
+- **Tabnine** (AI assistant)
+- **CodeWhisperer** (AWS)
+- **Any AI system** that can read files and execute Python scripts
+
+## Key Principles
+
+1. **AI-First Design**: All structures are machine-readable
+2. **Framework Agnostic**: Works with any technology stack
+3. **Accessibility First**: WCAG compliance built-in
+4. **Performance Optimized**: Core Web Vitals targets
+5. **Token-Based**: Scalable design system architecture
+6. **Pattern-Driven**: Proven UI patterns
+7. **Validation Ready**: Automated checking
+
+## Version
+Current version: 2.0 (AI-Native)
+Last updated: 2026-07-23
+
+## License
+This skill is designed for universal AI compatibility and can be used by any AI system for design intelligence and UI/UX guidance.

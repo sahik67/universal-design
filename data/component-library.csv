@@ -1,0 +1,19 @@
+library_name,framework,components_count,variants,features,pricing,accessibility,performance,description
+Unified UI,React,75,16800,Token-driven theming,Framer Motion,Radix UI,Free npm,WCAG AA,Tree-shakeable,Scalable React design system with 75+ components
+shadcn/ui,React,50+,4000+,Copy-paste,Free,WCAG AA,Tree-shakeable,Beautifully designed components built with Radix UI
+Once UI,React/Next.js,100+,5000+,Pro templates,Figma integration,Core free Pro paid,WCAG AA,Optimized,Design system for indie creators with Pro templates
+Plex UI,React,65,22000,Three-layer tokens,Figma Variables,React free Figma paid,WCAG AA,Optimized,22,000+ variants with three-layer token system
+DS0,React,95,Unknown,AI-native,Framer Motion,Radix UI,Unknown,WCAG AA,Optimized,AI-native design system with decision trees
+7onic,React,42,Unknown,Figma tokens,Radix UI,Open source,WCAG AA,Dual Tailwind support,Zero design-code drift with Figma tokens
+VOIT,Figma,10000,Unknown,10k components,Variables,$99 lifetime,WCAG AA,Unknown,Premium Figma UI kit with 10k+ components
+Create UI,React/Figma,65,16800,Figma + React sync,Free tier Pro paid,WCAG AA,Production-ready,Components in both Figma and React
+Shadcnblocks,shadcn/ui,1914,Unknown,1779 blocks,17 templates,$49 lifetime,WCAG AA,Optimized,Premium shadcn/ui blocks and templates
+Mantine,React,100+,Unknown,Enterprise features,MIT free Pro paid,WCAG AA,Tree-shakeable,Full-featured React component library
+Chakra UI,React,30+,Unknown,Accessible themeable,MIT,WCAG AA,Tree-shakeable,Accessible component library
+Material UI,React,50+,Unknown,Material Design,MIT,WCAG AA,Tree-shakeable,React implementation of Material Design
+Ant Design,React,50+,Unknown,Enterprise features,MIT,WCAG AA,Tree-shakeable,Enterprise-class UI design language
+Radix UI,React,30+,Unknown,Headless primitives,MIT,WCAG AA,Minimal,Unstyled accessible components
+Headless UI,React,10+,Unknown,Headless primitives,MIT,WCAG AA,Minimal,Unstyled accessible components for Vue and React
+Heroicons,React,200+,Unknown,SVG icons,MIT,N/A,Minimal,Beautiful hand-crafted SVG icons
+Lucide React,React,1000+,Unknown,SVG icons,MIT,N/A,Minimal,Beautiful & consistent icon toolkit
+Tabler Icons,React,4000+,Unknown,SVG icons,MIT,N/A,Minimal,Set of over 4000 free MIT-licensed icons

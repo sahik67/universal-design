@@ -1,0 +1,53 @@
+component_category,component_name,variants,accessibility_features,performance_notes,framework_support,description
+Buttons,Primary Button,5 sizes × 3 states × 2 styles,ARIA labels, keyboard nav, focus visible,Tree-shakeable, minimal CSS,React,Vue,Svelte,Angular,Primary action button with hover/active/focus states
+Buttons,Secondary Button,5 sizes × 3 states × 2 styles,ARIA labels, keyboard nav, focus visible,Tree-shakeable, minimal CSS,React,Vue,Svelte,Angular,Secondary action button with outline style
+Buttons,Icon Button,3 sizes × 3 states,ARIA labels, keyboard nav, tooltip support,Tree-shakeable, SVG only,React,Vue,Svelte,Angular,Icon-only button with accessible label
+Buttons,Button Group,2 layouts × 3 variants,ARIA role group, keyboard nav,Tree-shakeable, shared styles,React,Vue,Svelte,Angular,Grouped buttons with connected states
+Forms,Text Input,4 sizes × 3 states × 2 variants,ARIA labels, error states, helper text,Minimal DOM, no layout thrashing,React,Vue,Svelte,Angular,Text input with validation states
+Forms,Textarea,3 sizes × 3 states,ARIA labels, auto-resize option,Minimal DOM, virtual scroll,React,Vue,Svelte,Angular,Textarea with character count
+Forms,Select,4 sizes × 3 states,ARIA labels, keyboard nav, search option,Tree-shakeable, virtual list,React,Vue,Svelte,Angular,Select dropdown with search
+Forms,Checkbox,2 sizes × 3 states,ARIA checked, keyboard nav,Minimal DOM, no repaint,React,Vue,Svelte,Angular,Checkbox with indeterminate state
+Forms,Radio Group,2 sizes × 3 states,ARIA role radiogroup, keyboard nav,Minimal DOM, shared styles,React,Vue,Svelte,Angular,Radio button group
+Forms,Switch,2 sizes × 3 states,ARIA checked, keyboard nav,Minimal DOM, CSS transition,React,Vue,Svelte,Angular,Toggle switch with animation
+Forms,Slider,2 sizes × 3 states,ARIA valuenow, keyboard nav,Minimal DOM, requestAnimationFrame,React,Vue,Svelte,Angular,Range slider with steps
+Navigation,Top Nav,3 variants × 2 modes,ARIA navigation, keyboard nav, skip links,Minimal DOM, sticky optimization,React,Vue,Svelte,Angular,Top navigation bar
+Navigation,Sidebar,3 variants × 2 modes,ARIA navigation, keyboard nav, collapsible,Tree-shakeable, CSS containment,React,Vue,Svelte,Angular,Sidebar navigation
+Navigation,Breadcrumb,2 variants,ARIA navigation, keyboard nav,Minimal DOM, text truncation,React,Vue,Svelte,Angular,Breadcrumb navigation
+Navigation,Tabs,3 variants × 2 orientations,ARIA tablist, keyboard nav, lazy content,Tree-shakeable, CSS containment,React,Vue,Svelte,Angular,Tab component with panels
+Navigation,Pagination,3 variants,ARIA navigation, keyboard nav,Minimal DOM, virtual pages,React,Vue,Svelte,Angular,Pagination with ellipsis
+Data Display,Card,5 variants × 3 elevations,ARIA region, semantic heading,Minimal DOM, CSS containment,React,Vue,Svelte,Angular,Card component with variants
+Data Display,Avatar,4 sizes × 3 variants,ARIA img, fallback text,Minimal DOM, CSS masking,React,Vue,Svelte,Angular,Avatar with fallback
+Data Display,Badge,4 variants × 3 sizes,ARIA status, color semantic,Minimal DOM, CSS only,React,Vue,Svelte,Angular,Badge/status indicator
+Data Display,Table,3 variants × 2 modes,ARIA grid, sortable, keyboard nav,Virtual scroll, lazy rows,React,Vue,Svelte,Angular,Data table with sorting
+Data Display,Data Grid,2 variants,ARIA grid, sortable, filterable,Virtual scroll, lazy render,React,Vue,Advanced data grid
+Data Display,List,3 variants × 2 modes,ARIA list, keyboard nav,Virtual scroll, lazy items,React,Vue,Svelte,Angular,List component with variants
+Data Display,Tree View,2 variants,ARIA tree, keyboard nav, expandable,Virtual scroll, lazy nodes,React,Vue,Tree view component
+Overlay,Modal,3 sizes × 2 variants,ARIA dialog, focus trap, escape key,Minimal DOM, CSS containment,React,Vue,Svelte,Angular,Modal dialog
+Overlay,Drawer,4 positions × 2 variants,ARIA dialog, focus trap, swipe close,Minimal DOM, CSS transform,React,Vue,Svelte,Angular,Slide-out drawer
+Overlay,Tooltip,4 positions × 2 variants,ARIA description, keyboard nav,Minimal DOM, CSS only,React,Vue,Svelte,Angular,Tooltip component
+Overlay,Popover,4 positions × 2 variants,ARIA description, focus trap,Minimal DOM, CSS containment,React,Vue,Svelte,Angular,Popover with content
+Overlay,Dropdown,2 variants,ARIA menu, keyboard nav,Minimal DOM, CSS only,React,Vue,Svelte,Angular,Dropdown menu
+Feedback,Alert,4 variants × 2 sizes,ARIA alert, role alert,Minimal DOM, CSS only,React,Vue,Svelte,Angular,Alert/banner component
+Feedback,Toast,4 positions × 3 variants,ARIA live region, auto-dismiss,Minimal DOM, CSS animation,React,Vue,Svelte,Angular,Toast notification
+Feedback,Progress,3 variants,ARIA valuenow, indeterminate state,Minimal DOM, CSS animation,React,Vue,Svelte,Angular,Progress indicator
+Feedback,Spinner,3 sizes,ARIA busy, minimal markup,Minimal DOM, CSS animation,React,Vue,Svelte,Angular,Loading spinner
+Feedback,Skeleton,5 variants,ARIA loading, shimmer effect,Minimal DOM, CSS animation,React,Vue,Svelte,Angular,Skeleton loading state
+Layout,Container,3 variants,semantic main, responsive,Minimal DOM, CSS containment,React,Vue,Svelte,Angular,Responsive container
+Layout,Grid,3 variants × 12 columns,ARIA grid, responsive,Minimal DOM, CSS grid,React,Vue,Svelte,Angular,Grid layout system
+Layout,Stack,3 directions × gap scale,semantic section, responsive,Minimal DOM, CSS flexbox,React,Vue,Svelte,Angular,Stack layout component
+Layout,Divider,3 variants,ARIA separator, semantic,Minimal DOM, CSS only,React,Vue,Svelte,Angular,Divider/separator
+Layout,Spacer,3 variants,semantic spacer, responsive,Minimal DOM, CSS only,React,Vue,Svelte,Angular,Spacer component
+Charts,Bar Chart,3 variants × 2 orientations,ARIA chart, keyboard nav,SVG only, minimal DOM,React,Vue,Bar chart visualization
+Charts,Line Chart,3 variants,ARIA chart, keyboard nav,SVG only, minimal DOM,React,Vue,Line chart visualization
+Charts,Pie Chart,2 variants,ARIA chart, keyboard nav,SVG only, minimal DOM,React,Vue,Pie chart visualization
+Charts,Area Chart,2 variants,ARIA chart, keyboard nav,SVG only, minimal DOM,React,Vue,Area chart visualization
+Charts,Metric Card,3 variants,ARIA region, semantic,Minimal DOM, CSS only,React,Vue,Svelte,Angular,Metric display card
+Charts,Sparkline,2 variants,ARIA img, fallback text,SVG only, minimal DOM,React,Vue,Sparkline chart
+AI,Chat Input,2 variants,ARIA textbox, auto-resize,Minimal DOM, no layout thrashing,React,Vue,Chat input with send button
+AI,Chat Message,3 variants,ARIA region, semantic,Minimal DOM, CSS containment,React,Vue,Chat message bubble
+AI,Typing Indicator,2 variants,ARIA live, minimal markup,Minimal DOM, CSS animation,React,Vue,Typing indicator
+AI,Quick Reply,2 variants,ARIA button, keyboard nav,Minimal DOM, CSS only,React,Vue,Quick reply buttons
+Motion,Transition,5 variants,prefers-reduced-motion,Minimal DOM, CSS transition,React,Vue,Svelte,Angular,Transition component
+Motion,Animation,4 variants,prefers-reduced-motion,Minimal DOM, CSS animation,React,Vue,Svelte,Angular,Animation component
+Motion,Spring,3 variants,prefers-reduced-motion,Minimal DOM, spring physics,React,Vue,Svelte,Spring animation
+Motion,Stagger,2 variants,prefers-reduced-motion,Minimal DOM, CSS delay,React,Vue,Svelte,Angular,Stagger children

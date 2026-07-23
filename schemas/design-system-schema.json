@@ -1,0 +1,376 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UI/UX Pro Max Design System Schema",
+  "description": "Universal schema for design system output compatible with all AI systems",
+  "type": "object",
+  "required": ["version", "project_name", "category", "timestamp"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Schema version",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "project_name": {
+      "type": "string",
+      "description": "Project or product name"
+    },
+    "category": {
+      "type": "string",
+      "description": "Product category (SaaS, e-commerce, portfolio, etc.)",
+      "enum": ["SaaS", "e-commerce", "portfolio", "dashboard", "entertainment", "tool", "productivity", "hybrid", "General"]
+    },
+    "timestamp": {
+      "type": "string",
+      "description": "ISO 8601 timestamp",
+      "format": "date-time"
+    },
+    "pattern": {
+      "type": "object",
+      "description": "Layout pattern specification",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Pattern name"
+        },
+        "sections": {
+          "type": "string",
+          "description": "Section order separated by >"
+        },
+        "cta_placement": {
+          "type": "string",
+          "description": "Primary CTA placement"
+        },
+        "color_strategy": {
+          "type": "string",
+          "description": "Color strategy description"
+        },
+        "conversion": {
+          "type": "string",
+          "description": "Conversion optimization notes"
+        }
+      }
+    },
+    "style": {
+      "type": "object",
+      "description": "Style specification",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Style category name"
+        },
+        "type": {
+          "type": "string",
+          "description": "Style type"
+        },
+        "effects": {
+          "type": "string",
+          "description": "Effects and animation notes"
+        },
+        "keywords": {
+          "type": "string",
+          "description": "Style keywords"
+        },
+        "best_for": {
+          "type": "string",
+          "description": "Best use cases"
+        },
+        "performance": {
+          "type": "string",
+          "description": "Performance characteristics"
+        },
+        "accessibility": {
+          "type": "string",
+          "description": "Accessibility notes"
+        },
+        "light_mode": {
+          "type": "string",
+          "description": "Light mode support indicator"
+        },
+        "dark_mode": {
+          "type": "string",
+          "description": "Dark mode support indicator"
+        }
+      }
+    },
+    "colors": {
+      "type": "object",
+      "description": "Color palette with semantic tokens",
+      "properties": {
+        "primary": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Primary color hex"
+        },
+        "on_primary": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "On-primary color hex"
+        },
+        "secondary": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Secondary color hex"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Accent/CTA color hex"
+        },
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Background color hex"
+        },
+        "foreground": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Foreground/text color hex"
+        },
+        "muted": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Muted color hex"
+        },
+        "border": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Border color hex"
+        },
+        "destructive": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Destructive/error color hex"
+        },
+        "ring": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Focus ring color hex"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Color usage notes"
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "description": "Typography specification",
+      "properties": {
+        "heading": {
+          "type": "string",
+          "description": "Heading font family"
+        },
+        "body": {
+          "type": "string",
+          "description": "Body font family"
+        },
+        "mood": {
+          "type": "string",
+          "description": "Typography mood/style"
+        },
+        "best_for": {
+          "type": "string",
+          "description": "Best use cases"
+        },
+        "google_fonts_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Google Fonts URL"
+        },
+        "css_import": {
+          "type": "string",
+          "description": "CSS import statement"
+        }
+      }
+    },
+    "tokens": {
+      "type": "object",
+      "description": "Design token architecture",
+      "properties": {
+        "primitive": {
+          "type": "object",
+          "description": "Primitive tokens (raw values)"
+        },
+        "semantic": {
+          "type": "object",
+          "description": "Semantic tokens (purpose-based)"
+        },
+        "component": {
+          "type": "object",
+          "description": "Component tokens (scoped)"
+        }
+      }
+    },
+    "dials": {
+      "type": "object",
+      "description": "Premium design dials configuration",
+      "properties": {
+        "variance": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Variance dial (1=minimal, 10=bold)"
+        },
+        "variance_label": {
+          "type": "string",
+          "description": "Variance level label"
+        },
+        "motion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Motion dial (1=subtle, 10=complex)"
+        },
+        "motion_label": {
+          "type": "string",
+          "description": "Motion level label"
+        },
+        "density": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Density dial (1=spacious, 10=dense)"
+        },
+        "density_label": {
+          "type": "string",
+          "description": "Density level label"
+        },
+        "accessibility": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Accessibility dial (1=AA basic, 10=AAA full)"
+        },
+        "accessibility_label": {
+          "type": "string",
+          "description": "Accessibility level label"
+        },
+        "performance": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Performance dial (1=basic, 10=maximum)"
+        },
+        "performance_label": {
+          "type": "string",
+          "description": "Performance level label"
+        }
+      }
+    },
+    "accessibility_config": {
+      "type": "object",
+      "description": "Accessibility configuration",
+      "properties": {
+        "contrast_target": {
+          "type": "number",
+          "description": "Contrast ratio target"
+        },
+        "focus_visible": {
+          "type": "boolean",
+          "description": "Focus states visible"
+        },
+        "screen_reader": {
+          "type": "string",
+          "enum": ["basic", "enhanced", "full"],
+          "description": "Screen reader support level"
+        },
+        "reduced_motion": {
+          "type": "boolean",
+          "description": "Reduced motion support"
+        },
+        "high_contrast": {
+          "type": "boolean",
+          "description": "High contrast mode support"
+        }
+      }
+    },
+    "performance_config": {
+      "type": "object",
+      "description": "Performance configuration",
+      "properties": {
+        "bundle_target": {
+          "type": "string",
+          "description": "Bundle size target"
+        },
+        "lazy_images": {
+          "type": "boolean",
+          "description": "Lazy image loading"
+        },
+        "code_splitting": {
+          "type": "boolean",
+          "description": "Code splitting enabled"
+        },
+        "tree_shaking": {
+          "type": "boolean",
+          "description": "Tree shaking enabled"
+        },
+        "resource_hints": {
+          "type": "boolean",
+          "description": "Resource hints enabled"
+        },
+        "critical_css": {
+          "type": "boolean",
+          "description": "Critical CSS inlining"
+        }
+      }
+    },
+    "spacing_scale": {
+      "type": "object",
+      "description": "Spacing scale tokens",
+      "properties": {
+        "xs": {
+          "type": "string",
+          "pattern": "^\\d+px$",
+          "description": "Extra small spacing"
+        },
+        "sm": {
+          "type": "string",
+          "pattern": "^\\d+px$",
+          "description": "Small spacing"
+        },
+        "md": {
+          "type": "string",
+          "pattern": "^\\d+px$",
+          "description": "Medium spacing"
+        },
+        "lg": {
+          "type": "string",
+          "pattern": "^\\d+px$",
+          "description": "Large spacing"
+        },
+        "xl": {
+          "type": "string",
+          "pattern": "^\\d+px$",
+          "description": "Extra large spacing"
+        },
+        "2xl": {
+          "type": "string",
+          "pattern": "^\\d+px$",
+          "description": "2X large spacing"
+        },
+        "3xl": {
+          "type": "string",
+          "pattern": "^\\d+px$",
+          "description": "3X large spacing"
+        }
+      }
+    },
+    "key_effects": {
+      "type": "string",
+      "description": "Key visual effects and animations"
+    },
+    "anti_patterns": {
+      "type": "string",
+      "description": "Anti-patterns to avoid"
+    },
+    "decision_rules": {
+      "type": "object",
+      "description": "Design decision rules"
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"],
+      "description": "Rule severity level"
+    }
+  }
+}
